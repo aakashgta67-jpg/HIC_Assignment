@@ -1,0 +1,16 @@
+services:
+  api:
+    build:
+      context: .
+      target: production
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./vm_manager.db
+      - DEBUG=false
+    volumes:
+      - db-data:/app
+    restart: unless-stopped
+
+volumes:
+  db-data:

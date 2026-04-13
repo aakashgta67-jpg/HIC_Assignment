@@ -1,0 +1,9 @@
+fastapi==0.135.3
+httpx==0.28.1
+pydantic==2.12.5
+pydantic-settings==2.13.1
+pydantic_core==2.41.5
+pytest==9.0.3
+ruff==0.15.10
+SQLAlchemy==2.0.49
+uvicorn==0.44.0
